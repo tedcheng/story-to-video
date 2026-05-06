@@ -1,12 +1,32 @@
 # Story to Video
 
-> Turn a one-line idea into a hand-painted animated short — with characters that stay consistent across every shot.
+> A [Claude Code](https://claude.com/claude-code) skill that turns a one-line idea into character consistent video across every shot.
 
-![Hero — sky launch from "The Broom and the Stag"](examples/broom-and-stag/storyboard-images/shot-06-sky-launch.png)
+Example below: *"The Broom and the Stag"*.
 
-> *A frame from the included example: "The Broom and the Stag" — a 55-second Studio Ghibli-flavored Harry Potter side story, generated end-to-end in about 12 minutes for ~$15.*
+**1. Lock the cast.** Canonical PNG → image-edit derivatives. Same face, hair, wardrobe.
 
-A [Claude Code](https://claude.com/claude-code) skill that runs an end-to-end pipeline:
+| Canonical | Running 3/4 | Face — awe | Mounted on broom |
+|---|---|---|---|
+| ![](examples/broom-and-stag/reference-images/A1-canonical.png) | ![](examples/broom-and-stag/reference-images/A1-running-3q.png) | ![](examples/broom-and-stag/reference-images/A1-face-awe.png) | ![](examples/broom-and-stag/reference-images/A1-mounted-profile.png) |
+
+| Canonical | Bow | Eye close-up | Galloping |
+|---|---|---|---|
+| ![](examples/broom-and-stag/reference-images/B1-canonical.png) | ![](examples/broom-and-stag/reference-images/B1-bow.png) | ![](examples/broom-and-stag/reference-images/B1-eye-closeup.png) | ![](examples/broom-and-stag/reference-images/B1-galloping-side.png) |
+
+**2. Edit those refs into every shot.**
+
+| 1 — Establishing | 2 — Pursuit | 3 — Discovery |
+|---|---|---|
+| ![](examples/broom-and-stag/storyboard-images/shot-01-establishing-highlands.png) | ![](examples/broom-and-stag/storyboard-images/shot-02-pursuit-heather.png) | ![](examples/broom-and-stag/storyboard-images/shot-03-discovery-clearing.png) |
+| **4 — Eye Contact** | **5 — Release & Mount** | **6 — Sky Launch** |
+| ![](examples/broom-and-stag/storyboard-images/shot-04-eye-contact.png) | ![](examples/broom-and-stag/storyboard-images/shot-05-release-mount.png) | ![](examples/broom-and-stag/storyboard-images/shot-06-sky-launch.png) |
+
+**3. Animate and concatenate.** → [`final-480p.mp4`](examples/broom-and-stag/videos-480p/final-480p.mp4)
+
+---
+
+## The pipeline
 
 | Stage | What happens | Output |
 |---|---|---|
@@ -31,32 +51,6 @@ This skill enforces a discipline:
 3. For every storyboard panel, send the relevant character + environment + prop reference PNGs to nano-banana-2's `/edit` endpoint along with the scene prompt. The model paints a new scene but **preserves the visual identity** of everything you marked as canonical.
 
 That's it. That's the secret. The rest of the skill is structure around making sure you don't skip steps and don't burn $30 on video before you know whether the look survives animation.
-
----
-
-## What it produces
-
-Here are the six storyboard panels generated for the example, **using the same witch and the same stag in every shot**:
-
-| Shot 1 — Establishing | Shot 2 — Pursuit | Shot 3 — Discovery |
-|---|---|---|
-| ![](examples/broom-and-stag/storyboard-images/shot-01-establishing-highlands.png) | ![](examples/broom-and-stag/storyboard-images/shot-02-pursuit-heather.png) | ![](examples/broom-and-stag/storyboard-images/shot-03-discovery-clearing.png) |
-| **Shot 4 — Eye Contact** | **Shot 5 — Release & Mount** | **Shot 6 — Sky Launch** |
-| ![](examples/broom-and-stag/storyboard-images/shot-04-eye-contact.png) | ![](examples/broom-and-stag/storyboard-images/shot-05-release-mount.png) | ![](examples/broom-and-stag/storyboard-images/shot-06-sky-launch.png) |
-
-The **reference bible** is what holds character identity across all six. Here's what locked the witch in place:
-
-| Canonical (text-to-image) | Running pose (image edit) | Awe close-up (image edit) | Mounted on broom (image edit) |
-|---|---|---|---|
-| ![](examples/broom-and-stag/reference-images/A1-canonical.png) | ![](examples/broom-and-stag/reference-images/A1-running-3q.png) | ![](examples/broom-and-stag/reference-images/A1-face-awe.png) | ![](examples/broom-and-stag/reference-images/A1-mounted-profile.png) |
-
-And the stag:
-
-| Canonical | Bow (with broom in antlers) | Eye close-up | Galloping side |
-|---|---|---|---|
-| ![](examples/broom-and-stag/reference-images/B1-canonical.png) | ![](examples/broom-and-stag/reference-images/B1-bow.png) | ![](examples/broom-and-stag/reference-images/B1-eye-closeup.png) | ![](examples/broom-and-stag/reference-images/B1-galloping-side.png) |
-
-The final assembled 55-second film is at [`examples/broom-and-stag/videos-480p/final-480p.mp4`](examples/broom-and-stag/videos-480p/final-480p.mp4).
 
 ---
 

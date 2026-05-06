@@ -16,6 +16,7 @@ venv/
 # Editor
 .vscode/
 .idea/
+.obsidian/
 *.swp
 
 # User-generated project output (in case people clone and run inside the repo)
