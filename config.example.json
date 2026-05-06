@@ -1,0 +1,49 @@
+{
+  "_doc": "Example config file for the story-to-video skill. Save as config.json inside the project subdirectory (e.g. yufu/config.json). Scripts auto-detect config.json in cwd, or any *-config.json file as fallback. Always run gen scripts from inside the project subdirectory.",
+
+  "ref_dir": "reference-images",
+  "panel_dir": "storyboard-images",
+  "video_dir": "videos-480p",
+
+  "resolution": "480p",
+  "aspect_ratio": "16:9",
+  "generate_audio": true,
+
+  "style_preamble": "A still frame from a traditional Chinese ink-wash animation (水墨动画) in the style of Shanghai Animation Film Studio classics like 《山水情》(1988) and 《小蝌蚪找妈妈》(1960). Hand-painted look: black ink (墨) brush strokes on off-white rice paper (宣纸), soft tonal washes, visible brush texture, generous negative space (留白). Mostly monochrome with at most a touch of pale ochre or muted indigo. NO photo-realism, NO 3D, NO anime, NO bright saturated colors, NO text/captions/subtitles in the image. 16:9 widescreen.",
+
+  "style_tail": "Style: traditional Chinese ink-wash animation in the manner of 《山水情》(1988). Hand-painted brush strokes remain visible. NO photo-realism, NO 3D. Subtle natural motion only.",
+
+  "ref_discipline": "CRITICAL: Maintain the EXACT visual identity of any characters, environments, or objects shown in the provided reference images. Same face, same robe, same body type for any characters; same landscape elements; same prop shapes; same ink-wash painting style. Do NOT redesign anything that appears in the references.",
+
+  "canonical": {
+    "A1-canonical-front-current": "Half-body portrait of Qu Yuan (屈原), an ancient Chinese poet from the Warring States period, exiled scholar, approximately 50 years old. Tall and lean, slightly stooped. Gaunt face with sunken cheeks, deep sharp eyes, sparse greying beard. He wears a faded grey-blue long robe. He carries a knotted bamboo cane. Plain rice-paper background — this is a CHARACTER REFERENCE SHEET, isolate the figure cleanly with lots of negative space.",
+
+    "A2-canonical-boat-distant": "Medium-distant shot of a fisherman recluse (渔父), approximately 65 years old. He sits in his small wooden skiff, paddle resting across his knees. He wears a coarse straw rain cape (蓑衣) and wide conical bamboo hat (斗笠) tilted forward — face entirely hidden in the shadow of the hat brim. The face is NEVER fully visible throughout the film. Spare, calm, like a Daoist sage. Plain rice-paper background, minimal environment."
+  },
+
+  "shots": {
+    "1": {
+      "slug": "shot-01-river-mist",
+      "refs": ["B1-wide.png"],
+      "scene": "Pure environment shot. Pale grey mist over still water at dawn, faint distant misty mountains, soft swaying reeds at the lower edge. Add a single faint silhouette of a water bird flying across the upper portion. No human figures. Vast empty composition emphasizing 留白."
+    },
+    "2": {
+      "slug": "shot-02-qu-yuan-walking",
+      "refs": ["A1-profile-current.png", "B1-bank.png", "C-props-sheet.png"],
+      "scene": "Place the exiled Qu Yuan figure (matching the character reference exactly) walking slowly across the marshy riverbank, leaning on the bamboo cane. Medium-long shot. Sparse brushwork, vast misty landscape."
+    }
+  },
+
+  "shots_video": {
+    "1": {
+      "slug": "shot-01-river-mist",
+      "duration_seconds": 8,
+      "motion_prompt": "Pale grey mist over the river surface drifts slowly from right to left. The tall reeds in the lower-right portion of the frame sway gently in a soft breeze. A single faint silhouette of a water bird flies slowly across the upper-right area of the frame, passing leftward. The camera holds completely still — a fixed wide establishing shot. Tranquil, contemplative atmosphere."
+    },
+    "2": {
+      "slug": "shot-02-qu-yuan-walking",
+      "duration_seconds": 12,
+      "motion_prompt": "Slow forward camera push-in from wide to medium. The exiled scholar walks slowly along the marshy riverbank from left to right, leaning on his bamboo cane, his long robe trailing in the soft river breeze. His shoulders bent, footsteps deliberate and tired. The reeds and grasses bend slightly in the wind."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+# Secrets
+.env
+.env.*
+*.key
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# User-generated project output (in case people clone and run inside the repo)
+# Comment these out if you want to commit your own example projects.
+ai-art/
+*-config.json
+!config.example.json

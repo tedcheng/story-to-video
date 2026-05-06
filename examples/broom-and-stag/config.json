@@ -1,0 +1,99 @@
+{
+  "_doc": "Config for The Broom and the Stag — a Miyazaki-styled Harry Potter side story. Read by gen_image.py and gen_video.py.",
+
+  "ref_dir": "reference-images",
+  "panel_dir": "storyboard-images",
+  "video_dir": "videos-480p",
+
+  "resolution": "480p",
+  "aspect_ratio": "16:9",
+  "generate_audio": true,
+
+  "style_preamble": "A still frame from a hand-painted Studio Ghibli / Miyazaki animated film, in the visual tradition of Spirited Away (2001) and Princess Mononoke (1997) as directed by Hayao Miyazaki and art-directed by Kazuo Oga. Lush watercolor backgrounds with visible brush texture, painterly cloud and mist forms, soft volumetric atmosphere, deeply saturated natural colors — rich teals, evergreen, dawn amber, mist-blue, with rust-ochre and faint magenta accents. Cel-style character rendering with clean confident ink lines and flat-but-luminous color fills; eyes large and expressive in the Ghibli manner. NO Western photo-realism, NO 3D render, NO CGI sheen, NO Disney/Pixar styling, NO anime fan-art look, NO neon, NO text/captions/subtitles in the image, NO modern photographic depth-of-field bokeh. 16:9 widescreen.",
+
+  "style_tail": "Style: hand-painted Studio Ghibli / Miyazaki film, Spirited Away saturated full palette. Painted brush texture remains visible. NO photo-realism, NO 3D, NO CGI sheen. Subtle natural motion only.",
+
+  "ref_discipline": "CRITICAL: Maintain the EXACT visual identity of any characters, environments, props, or atmosphere shown in the provided reference images. Same face, same hair, same robe and scarf colors, same body type for any characters; same antler shape and coat luminance for the stag; same landscape elements; same broom shape; same Studio Ghibli painted style. Do NOT redesign anything that appears in the references. Do NOT change the visual style.",
+
+  "canonical": {
+    "A1-canonical": "Full-body portrait of a young witch, approximately 13–14 years old. Slim build, of average height. She has long dark brown hair, mid-back length, slightly damp and tousled. Pale skin, expressive large dark eyes, soft determined expression. She wears a deep navy blue wizarding outer cloak (knee length) over a darker navy knee-length tunic, cinched with a simple worn brown leather belt. A thick knit scarf in muted rust-ochre is wrapped around her neck. Her boots are scuffed brown leather, slightly mud-spattered. She holds nothing in her hands. NO house insignia, NO emblems, NO logos. She stands facing the camera, neutral pose, arms slightly at her sides. This is a CHARACTER REFERENCE SHEET — isolate the figure cleanly against a plain rice-paper-cream background with generous negative space. Hand-painted Studio Ghibli watercolor style, cel-shaded with confident ink lines.",
+
+    "B1-canonical": "Full-body portrait of a magnificent forest-spirit stag, slightly larger than a real red deer. Standing in a calm stately pose, body angled slightly toward the camera, head turned three-quarters facing the viewer. Coat is a luminous pearl-white, faintly glowing as if lit from within, with edges that softly dissolve into pale mist (translucent only at the very outer silhouette). Massive twelve-tine branching antlers, pale ivory, with a few wisps of grey mist and tiny strands of moss draped on the tines. Hooves of pale silver, faint glow at the ground around them. Eyes deep ancient amber-gold, calm and gentle, slightly almond-shaped, with a soft inner light. Faint trail of pale mist drifts behind the body. Half flesh, half spirit — solid form but with luminance. This is a CREATURE REFERENCE SHEET — isolate the stag cleanly against a plain rice-paper-cream background with generous negative space. Hand-painted Studio Ghibli watercolor style in the manner of Princess Mononoke's forest spirits, cel-shaded with confident ink lines.",
+
+    "E1-highlands-wide": "Pre-dawn Scottish highlands establishing landscape. Wide painterly vista with rolling heather hills in the foreground and middle distance, churning low clouds above, first warm amber light cracking through clouds from the right edge of frame, a few silver birch trees silhouetted on a far ridge, distant lochs catching the indigo sky in the far background. NO human figures, NO animals — pure environment plate. Saturated palette: deep teal sky, evergreen and purple-pink heather, warm amber accent on the right horizon, mist-blue middle distance. Hand-painted Studio Ghibli watercolor environment by Kazuo Oga, with visible brush texture and painterly cloud forms. 16:9 widescreen.",
+
+    "E2-heather-field": "Closer Scottish highland heather field at pre-dawn. Wet purple-pink heather flowers fill the foreground and middle ground, knee-high mist drifting through, scattered wet grey rocks. A single twisted gnarled rowan tree stands on the far left edge, its branches tilted by wind. Light rain falls. Background fades into mist with hints of more hills beyond. NO human figures, NO animals — pure environment plate. Saturated greens, magenta-pink heather, mist-blue, evergreen. Hand-painted Studio Ghibli watercolor environment, painterly mist. 16:9 widescreen.",
+
+    "E3-misty-clearing": "A hushed misty clearing in the highlands at pre-dawn. A roughly circular hollow surrounded by ancient gnarled oak and rowan trees with moss-draped branches forming an arched canopy. Carpet of bluebell-grey grass on the ground. Thick volumetric mist hangs throughout the clearing, broken by pale shafts of dawn light filtering down through the trees. Atmosphere of suspended stillness, sacred quiet. NO human figures, NO animals — pure environment plate. Cool palette: deep teal shadows, evergreen, mist-blue, with faint amber light shafts. Hand-painted Studio Ghibli watercolor environment, painterly mossy textures. 16:9 widescreen.",
+
+    "E4-dawn-sky": "An exploding cinematic dawn sky. Parting clouds with dramatic painterly rolling forms, brilliant warm amber sun rays bursting from the upper-right, deep indigo and twilight purple at the upper-left edges, hints of magenta and rose where light meets cloud. A distant flock of birds wheels across the lower-mid frame. Far below, the silhouettes of highland ridges in deep teal. NO human figures except the distant birds. Saturated full palette: amber, magenta, indigo, evergreen ridges. Hand-painted Studio Ghibli watercolor cloud and sky in the manner of Castle in the Sky and Spirited Away. 16:9 widescreen.",
+
+    "C-broom-sheet": "Prop reference sheet showing a single hand-cut wooden broomstick from three angles: full-length side view (top of sheet), three-quarter angle showing both the handle and bristles (middle), and a close-up detail of the bristles bound in twine (bottom). The broom: weathered wood handle with visible natural grain, knotted twine binding the bristles, fanned out and slightly worn straw bristles. About 1.5m long. A faint magical shimmer along its length, brightest near the tip. Plain rice-paper-cream background with generous negative space. NO environment, NO character. Hand-painted Studio Ghibli watercolor style, cel-shaded with confident ink lines, like a model sheet for an animated film."
+  },
+
+  "shots": {
+    "1": {
+      "slug": "shot-01-establishing-highlands",
+      "refs": ["A1-running-3q.png", "E1-highlands-wide.png"],
+      "scene": "Pre-dawn highlands establishing shot. Wide painterly landscape: rolling heather hills under churning low cloud, first warm amber light cracking through from the right edge of frame. Silver birch silhouetted on a far ridge, distant lochs catching the indigo sky. The young witch (matching the character reference exactly, navy cloak, rust scarf) is a tiny silhouetted figure running across the middle distance, lower-left third of frame, moving toward the right. Vast scale, tiny human, rich saturated greens and ambers, painterly cloud forms."
+    },
+    "2": {
+      "slug": "shot-02-pursuit-heather",
+      "refs": ["A1-running-3q.png", "E2-heather-field.png"],
+      "scene": "Mid-low tracking shot. Place the young witch (matching the character reference exactly — same face, same long dark hair plastered by rain, same navy cloak, same rust scarf) sprinting through wet purple-pink heather. Her hair whips behind her, scarf trailing. Her gaze is fixed intensely ahead off-screen right. Camera angle slightly low, capturing her mid-stride against the heather field with knee-high mist. A twisted rowan tree at the far left edge. Wet grey rocks scattered. Saturated greens and pinks of heather, rich teals in the mist, dramatic painterly atmosphere."
+    },
+    "3": {
+      "slug": "shot-03-discovery-clearing",
+      "refs": ["A1-face-awe.png", "B1-bow.png", "E3-misty-clearing.png", "C-broom-sheet.png"],
+      "scene": "The witch (matching the character reference exactly) has skidded to a stop at the edge of a misty clearing, seen from behind/three-quarter back, lower-left of frame, breathing hard. Through the thick mist of the clearing in the centre/right of frame: the great forest-spirit stag (matching the stag reference exactly — pearl-white luminous coat, twelve-tine antlers with moss/mist, amber-gold eyes), standing motionless with head slightly bowed. The witch's broomstick (matching the broom reference) is snagged crosswise in its antlers. Shafts of pale dawn light filter through gnarled mossy trees. The clearing is hushed, mist hangs thick. Witch as small foreground silhouette, stag as the luminous focal point in middle distance."
+    },
+    "4": {
+      "slug": "shot-04-eye-contact",
+      "refs": ["A1-face-awe.png", "B1-eye-closeup.png"],
+      "scene": "Split into two halves of a single composition (or near-symmetric two-shot): on the left, an extreme close-up of the witch's face (matching the character reference exactly — same face, same dark hair plastered by rain, same expressive dark eyes), looking up in stunned awe, lips slightly parted, a single droplet of rain on her cheek. On the right, an extreme close-up of the stag's ancient amber-gold eye (matching the stag reference exactly), with a faint reflection of the witch visible in the iris, mist drifting across the corner. Time stands still. Silent moment. Rich saturated palette: deep teals in shadows, warm gold of the eye, pale skin and dark hair."
+    },
+    "5": {
+      "slug": "shot-05-release-mount",
+      "refs": ["A1-mounted-profile.png", "B1-bow.png", "E3-misty-clearing.png", "C-broom-sheet.png"],
+      "scene": "Medium shot in the misty clearing. The forest-spirit stag (matching the stag reference exactly) has lowered its great head with grace, antlers tipped forward and down. The broomstick (matching the broom reference exactly) has just slid free of the antlers and floats gently mid-air, drifting toward the witch's outstretched hand. The witch (matching the character reference exactly — navy cloak, rust scarf, dark hair) stands beside the stag, half-turned to take the broom, expression calm and reverent. Painterly mist drifts. Soft amber pre-dawn light filters through gnarled trees. Saturated cool palette with warm magical accents."
+    },
+    "6": {
+      "slug": "shot-06-sky-launch",
+      "refs": ["A1-mounted-profile.png", "B1-galloping-side.png", "E4-dawn-sky.png"],
+      "scene": "Wide cinematic ending shot. The witch (matching the character reference exactly) on her broomstick (matching the broom reference) and the forest-spirit stag (matching the stag reference exactly) are mid-air, having just leapt skyward, ascending together at a slight angle from lower-left to upper-right. They are silhouetted-but-detailed against an exploding dawn sky: parting clouds with sunbeams piercing through, deep indigo at the upper-left edges, warm amber sun rays bursting from the upper-right. A distant flock of birds in the upper background. The stag gallops through the air, mist trailing from its hooves; the witch leans forward on her broom, hair and scarf streaming behind. Triumphant, painterly, full saturation: amber, magenta, indigo, evergreen far below."
+    }
+  },
+
+  "shots_video": {
+    "1": {
+      "slug": "shot-01-establishing-highlands",
+      "duration_seconds": 10,
+      "motion_prompt": "Slow steady right-to-left lateral camera drift across the highland vista. Low clouds churn slowly above, amber light slowly intensifies on the right edge as if dawn is rising further. Heather sways gently in a wind that moves left to right — opposite the camera, creating parallax. The tiny silhouette of the witch in the middle distance runs steadily from left toward the right, very small in the frame. Rain falls lightly. Painterly atmospheric, vast scale, tranquil but expectant."
+    },
+    "2": {
+      "slug": "shot-02-pursuit-heather",
+      "duration_seconds": 10,
+      "motion_prompt": "The camera tracks alongside the witch from a slightly low side-angle as she sprints forward through the heather. Her long dark hair whips behind her, her rust-ochre scarf trails in the wind, her cloak flares. Heather flowers brush past her legs in motion blur. The mist swirls and parts as she runs through it. Light rain falls. Her gaze remains fixed intensely ahead, breath visible. Steady tracking shot, dynamic but smooth — like a Ghibli running shot."
+    },
+    "3": {
+      "slug": "shot-03-discovery-clearing",
+      "duration_seconds": 10,
+      "motion_prompt": "Begin with the witch in the lower-left foreground skidding to a stop, breath catching. Slow forward camera push from her shoulder past her, revealing the stag in the misty clearing centre-right. Mist drifts thickly through the clearing left-to-right. The stag stands motionless, head slightly bowed, broom held in its antlers — only its faint luminance pulses softly. Pale dawn light filters down through the mossy trees in subtle shafts. Hushed, suspended, magical."
+    },
+    "4": {
+      "slug": "shot-04-eye-contact",
+      "duration_seconds": 5,
+      "motion_prompt": "Time slows almost to stillness. Mist drifts very slowly. On the witch's face, a single raindrop slides down her cheek. Her eyes widen by a fraction. On the stag's ancient amber-gold eye, the iris catches a faint glow, the reflection of the witch's silhouette barely visible. The eye blinks once, slowly. No camera movement. Held emotional moment."
+    },
+    "5": {
+      "slug": "shot-05-release-mount",
+      "duration_seconds": 10,
+      "motion_prompt": "The forest-spirit stag lowers its head smoothly and gracefully. The broomstick slides free of its antlers and floats gently mid-air — gravity does not apply — drifting calmly toward the witch's outstretched hand on the right. The witch's hand closes softly around the broom handle. She gathers her cloak and swings one leg over the broom, mounting it with reverent care. Mist drifts continuously through the clearing. Subtle pearl-white glow pulses around the stag. Slow, dignified pacing."
+    },
+    "6": {
+      "slug": "shot-06-sky-launch",
+      "duration_seconds": 10,
+      "motion_prompt": "The stag bursts into a gallop and leaps; the witch on her broom rises beside it. Both ascend at a steady upward angle from lower-left to upper-right of frame. Stag's mane and the witch's scarf and dark hair stream backward in the rushing wind. Mist trails from the stag's silver hooves as it gallops through the air. Clouds part dramatically, sunbeams burst outward from the upper-right amber sun. Distant birds wheel below. Camera holds wide and slowly pulls back, letting them rise into the dawn sky together. Triumphant, soaring, painterly motion."
+    }
+  }
+}
