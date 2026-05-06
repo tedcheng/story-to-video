@@ -1,5 +1,7 @@
 # Story to Video
 
+![](pipeline-collage.gif)
+
 > A [Claude Code](https://claude.com/claude-code) skill that turns a one-line idea into character consistent video across every shot.
 
 Example below: *"The Broom and the Stag"*.
